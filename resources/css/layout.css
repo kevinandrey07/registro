@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    background: #f5f6fa;
+}
+
+.app {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    grid-template-rows: 60px 1fr;
+    grid-template-areas:
+        "sidebar header"
+        "sidebar main";
+    min-height: 100vh;
+}
+
+#sidebar {
+    grid-area: sidebar;
+    background: #1e1e2f;
+    color: #fff;
+    padding: 1rem;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+}
+
+.brand img {
+    height: 40px;
+}
+
+.nav-item {
+    display: flex;
+    gap: .5rem;
+    padding: .6rem;
+    color: #cfd3ec;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.nav-item:hover,
+.nav-item.active {
+    background: #343aeb;
+    color: #fff;
+}
+
+.topbar {
+    grid-area: header;
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+    border-bottom: 1px solid #ddd;
+}
+
+.main-content {
+    grid-area: main;
+    padding: 1rem;
+    overflow-y: auto;
+}
+
+.user-area {
+    position: relative;
+}
+
+.user-dd {
+    display: none;
+    position: absolute;
+    right: 0;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    min-width: 160px;
+}
+
+.user-dd .dropdown-item {
+    width: 100%;
+    padding: .6rem;
+    border: none;
+    background: none;
+    text-align: left;
+}
